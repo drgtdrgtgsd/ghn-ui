@@ -1,3 +1,7 @@
+## 2.0.3
+
+- Trimmed redundant phrasing in `README.md`, `README_EN.md`, and package metadata.
+
 ## 2.0.2
 
 - Refactored documentation into clean standalone Chinese (`README.md`, default) and English (`README_EN.md`) editions without mixed bilingual headings.

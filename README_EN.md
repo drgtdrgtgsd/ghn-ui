@@ -6,13 +6,13 @@
 [![License: MITNC-1.0-GHN](https://img.shields.io/badge/License-MITNC--1.0%20%2B%20No%20Competition-red.svg)](https://github.com/drgtdrgtgsd/ghn-ui/blob/main/LICENSE)
 [![Demo APK](https://img.shields.io/badge/Demo%20APK-v2.0.0-30D158.svg)](https://github.com/drgtdrgtgsd/ghn-ui/releases/latest)
 
-A 120Hz Liquid Glass UI and custom GLSL shader kit for Flutter Impeller.
+A Liquid Glass UI and custom GLSL shader kit for Flutter Impeller.
 
 ---
 
 ## Live Previews
 
-Captured directly from `example/` running on a 120Hz Android device with Vulkan Impeller.
+Captured from `example/` running on an Android device with Impeller.
 
 | Metaball Selectors · Droplet Toggles · Sliders | Single Lens · 2-Blob Metaball · 7-Band Dock |
 | :---: | :---: |

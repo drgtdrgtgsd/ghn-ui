@@ -6,13 +6,13 @@
 [![License: MITNC-1.0-GHN](https://img.shields.io/badge/License-MITNC--1.0%20%2B%20No%20Competition-red.svg)](https://github.com/drgtdrgtgsd/ghn-ui/blob/main/LICENSE)
 [![Demo APK](https://img.shields.io/badge/Demo%20APK-v2.0.0-30D158.svg)](https://github.com/drgtdrgtgsd/ghn-ui/releases/latest)
 
-面向 Flutter Impeller 引擎的 120Hz 流体玻璃与光学着色器组件库。
+面向 Flutter Impeller 引擎的流体玻璃与光学着色器组件库。
 
 ---
 
 ## 效果演示
 
-以下均录制自 Android 120Hz 真机运行 `example/` 演示工程。
+录制自 Android 真机运行 `example/` 演示工程。
 
 | 融球选择按钮 · 水珠开关 · 水珠滑块 | 单水珠折射 · 双水滴融球 · 底栏色散 |
 | :---: | :---: |
