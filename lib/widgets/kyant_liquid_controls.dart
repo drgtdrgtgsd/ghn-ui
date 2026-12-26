@@ -9,6 +9,8 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:liquid_glass_widgets/liquid_glass_widgets.dart';
 
+import '../src/shader_loader.dart';
+
 /// 共享加载 Kyant0 液态玻璃胶囊折射 Shader (`shaders/kyant_capsule_lens.frag`)
 /// 修复多控件并发挂载竞态：复用同一个 in-flight Future，并支持在 `main()` 中预热。
 class KyantLiquidControls {
@@ -22,9 +24,7 @@ class KyantLiquidControls {
   static Future<ui.FragmentProgram?> precache() {
     if (_program != null) return Future<ui.FragmentProgram?>.value(_program);
     if (_inFlight != null) return _inFlight!;
-    _inFlight = ui.FragmentProgram.fromAsset(
-      'shaders/kyant_capsule_lens.frag',
-    ).then<ui.FragmentProgram?>((p) {
+    _inFlight = loadGhnShaderProgram('kyant_capsule_lens.frag').then<ui.FragmentProgram?>((p) {
       _program = p;
       return p;
     }).catchError((Object e) {

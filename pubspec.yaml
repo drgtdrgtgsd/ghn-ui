@@ -1,22 +1,35 @@
 name: ghn_ui
-description: "GHN UI — 120Hz Impeller Liquid Glass UI Kit & Custom GLSL Shaders for Flutter (2-Blob Metaball Morph Menu, 7-Band Spectral Dispersion Dock, Contiguous Progressive Edge Blur, 3D SDF Crystal Emblem, Mochi Browser Sheet & iOS 26 Glass Dialogs)."
-publish_to: "none"
-version: 2.0.0+1
+description: "120Hz Impeller Liquid Glass UI kit and GLSL shaders for Flutter: metaball menus, 7-band dispersion dock and controls, progressive blur, and 3D crystal onboarding."
+version: 2.0.0
+homepage: https://github.com/drgtdrgtgsd/ghn-ui
+repository: https://github.com/drgtdrgtgsd/ghn-ui
+issue_tracker: https://github.com/drgtdrgtgsd/ghn-ui/issues
+
+topics:
+  - liquid-glass
+  - shaders
+  - impeller
+  - glassmorphism
+  - ui
+
+platforms:
+  android:
+  ios:
 
 environment:
   sdk: ">=3.8.0 <4.0.0"
+  flutter: ">=3.35.0"
 
 dependencies:
   flutter:
     sdk: flutter
-  cupertino_icons: ^1.0.8
-  lucide_icons: ^0.257.0
   liquid_glass_widgets: ^0.10.6
-  soft_edge_blur: ^0.1.3
-  webview_flutter: ^4.10.0
   share_plus: ^12.0.1
+  soft_edge_blur: ^0.1.3
   url_launcher: ^6.3.2
-  path_provider: ^2.1.5
+  webview_flutter: ^4.10.0
+  webview_flutter_android: ^4.3.0
+  webview_flutter_wkwebview: ^3.18.0
 
 dev_dependencies:
   flutter_test:
@@ -24,7 +37,6 @@ dev_dependencies:
   flutter_lints: ^5.0.0
 
 flutter:
-  uses-material-design: true
   shaders:
     - shaders/top_edge_blur.frag
     - shaders/kyant_capsule_lens.frag

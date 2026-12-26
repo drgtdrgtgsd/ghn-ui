@@ -1,0 +1,16 @@
+# Exclude build artifacts, IDE metadata, and heavy platform outputs from pub.dev archive
+build/
+.dart_tool/
+.idea/
+*.iml
+*.apk
+*.aab
+*.ipa
+example/build/
+example/.dart_tool/
+example/android/.gradle/
+example/android/local.properties
+example/ios/Pods/
+example/ios/Flutter/ephemeral/
+example/pubspec.lock
+pubspec.lock

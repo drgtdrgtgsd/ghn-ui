@@ -4,12 +4,12 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/physics.dart';
+import 'package:ghn_ui/ghn_ui.dart';
 import 'package:liquid_glass_widgets/liquid_glass_widgets.dart';
 import 'package:lucide_icons/lucide_icons.dart';
 import 'package:soft_edge_blur/soft_edge_blur.dart';
 
-import '../ghn_ui.dart';
-import '../main.dart' show GhnDemoPrefs;
+import 'main.dart' show GhnDemoPrefs;
 
 /// GHN UI 演示应用：
 /// - 首次打开直接进入 3 步式 3D 水晶主题向导；

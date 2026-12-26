@@ -6,6 +6,8 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:liquid_glass_widgets/liquid_glass_widgets.dart';
 
+import '../src/shader_loader.dart';
+
 /// Tab configuration for [OriginLiquidDock].
 class OriginLiquidDockTab {
   const OriginLiquidDockTab({
@@ -58,9 +60,7 @@ class _OriginLiquidDockState extends State<OriginLiquidDock>
       return Future<ui.FragmentProgram?>.value(_cachedLensProgram);
     }
     if (_loadingFuture != null) return _loadingFuture!;
-    _loadingFuture = ui.FragmentProgram.fromAsset(
-      'shaders/kyant_capsule_lens.frag',
-    ).then<ui.FragmentProgram?>((prog) {
+    _loadingFuture = loadGhnShaderProgram('kyant_capsule_lens.frag').then<ui.FragmentProgram?>((prog) {
       _cachedLensProgram = prog;
       return prog;
     }).catchError((Object e) {

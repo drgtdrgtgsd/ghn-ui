@@ -4,6 +4,8 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:soft_edge_blur/soft_edge_blur.dart';
 
+import '../src/shader_loader.dart';
+
 /// Zero-`toImageSync` Impeller GPU progressive top-edge blur.
 ///
 /// Computes physical distance from top `yPx = uv.y * u_size.y` normalized by
@@ -28,7 +30,7 @@ class FastTopEdgeBlur extends StatefulWidget {
     if (_program != null || _loading) return;
     _loading = true;
     try {
-      _program = await ui.FragmentProgram.fromAsset('shaders/top_edge_blur.frag');
+      _program = await loadGhnShaderProgram('top_edge_blur.frag');
     } catch (e) {
       debugPrint('[FastTopEdgeBlur] shader load skipped: $e');
     } finally {

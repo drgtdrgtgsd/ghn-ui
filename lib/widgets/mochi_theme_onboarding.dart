@@ -10,6 +10,7 @@ import 'package:flutter/scheduler.dart';
 import 'package:flutter/services.dart';
 import 'package:liquid_glass_widgets/liquid_glass_widgets.dart';
 
+import '../src/shader_loader.dart';
 import 'ios26_liquid_press_button.dart';
 
 /// 启动时静默预加载 3D 水晶图标着色器与双 16-bit SDF 纹理，确保向导首帧 0 延迟满帧呈现
@@ -2968,9 +2969,7 @@ class _Interactive3DGlassModelState extends State<_Interactive3DGlassModel>
       return Future<ui.FragmentProgram?>.value(_cachedProgram);
     }
     if (_programFuture != null) return _programFuture!;
-    _programFuture = ui.FragmentProgram.fromAsset(
-      'shaders/mochi_3d_glass_emblem.frag',
-    ).then<ui.FragmentProgram?>((p) {
+    _programFuture = loadGhnShaderProgram('mochi_3d_glass_emblem.frag').then<ui.FragmentProgram?>((p) {
       _cachedProgram = p;
       return p;
     }).catchError((Object e) {

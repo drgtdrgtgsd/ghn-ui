@@ -4,11 +4,11 @@ import 'dart:io';
 import 'dart:ui' show PointerDeviceKind;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:ghn_ui/ghn_ui.dart';
 import 'package:liquid_glass_widgets/liquid_glass_widgets.dart';
 import 'package:path_provider/path_provider.dart';
 
-import 'demo/showcase_home_page.dart';
-import 'ghn_ui.dart';
+import 'showcase_home_page.dart';
 
 /// 轻量级持久化首次向导状态与所选主题（零额外重量依赖）
 class GhnDemoPrefs {

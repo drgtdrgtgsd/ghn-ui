@@ -7,6 +7,8 @@ import 'package:flutter/physics.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/scheduler.dart';
 
+import '../src/shader_loader.dart';
+
 /// 全局缓存并预热 Mochi 2-Blob `smin` 融球折射流体玻璃 + 面板退后圆角背景着色器 (`shaders/mochi_metaball_glass.frag`)
 class MochiMetaballShaderCache {
   MochiMetaballShaderCache._();
@@ -21,9 +23,7 @@ class MochiMetaballShaderCache {
       return Future<ui.FragmentProgram?>.value(_program);
     }
     if (_loadingFuture != null) return _loadingFuture!;
-    _loadingFuture = ui.FragmentProgram.fromAsset(
-      'shaders/mochi_metaball_glass.frag',
-    ).then<ui.FragmentProgram?>((prog) {
+    _loadingFuture = loadGhnShaderProgram('mochi_metaball_glass.frag').then<ui.FragmentProgram?>((prog) {
       _program = prog;
       return prog;
     }).catchError((Object e) {
