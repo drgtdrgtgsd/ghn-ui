@@ -11,6 +11,22 @@
 
 ---
 
+## 实机流体动效演示 Live 120Hz Demo Previews
+
+> 以下 GIF 均直接录制自 Android 120Hz Vulkan Impeller 真机运行 `example/` Demo。
+
+| 融球选择按钮 · 水珠开关 · 水珠滑块 | 单水珠折射 · 双水滴融球 · 7 波段色散底栏 |
+| :---: | :---: |
+| ![融球选择按钮与水珠开关滑块](https://raw.githubusercontent.com/drgtdrgtgsd/ghn-ui/main/doc/media/01_controls_droplets.gif) | ![单水珠折射与双水滴融球底栏](https://raw.githubusercontent.com/drgtdrgtgsd/ghn-ui/main/doc/media/02_glass_metaball_dock.gif) |
+| **点击胶囊原地 2-Blob 水滴拉丝展开选项；按住开关/滑块膨胀 1.5× 透明折射弯曲底层轨道** | **单水珠实时放大色散、双水滴 `smin` 液态桥融合、底栏 7 波段光谱透镜滑切** |
+
+| 真 3D 折射水晶向导 · 实时 SDF 形变 | 指尖弹射弹簧弹窗 · Mochi 自适应网页抽屉 |
+| :---: | :---: |
+| ![真3D折射水晶主题向导](https://raw.githubusercontent.com/drgtdrgtgsd/ghn-ui/main/doc/media/03_onboarding_3d_crystal.gif) | ![弹簧弹窗与Mochi网页抽屉](https://raw.githubusercontent.com/drgtdrgtgsd/ghn-ui/main/doc/media/04_overlays_browser_dialog.gif) |
+| **16-bit 欧氏 SDF 光线步进 3D 水晶自由拨转、水滴↔极光星芒形变、手写连笔微震与双手机主题预览** | **指尖原位弹射果冻弹窗 + 高斯聚焦 Toast + 底层 0.93× 退后与网页背景自适应渐进模糊顶栏** |
+
+---
+
 ## 核心特性 Highlights
 
 | 模块 Module | 核心组件 / 着色器 | 技术亮点 Key Techniques |

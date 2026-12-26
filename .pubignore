@@ -1,4 +1,5 @@
-# Exclude build artifacts, IDE metadata, and heavy platform outputs from pub.dev archive
+# Exclude build artifacts, IDE metadata, README GIFs (loaded via GitHub raw URL), and heavy outputs
+doc/media/
 build/
 .dart_tool/
 .idea/

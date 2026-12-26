@@ -1,6 +1,6 @@
 name: ghn_ui
 description: "120Hz Impeller Liquid Glass UI kit and GLSL shaders for Flutter: metaball menus, 7-band dispersion dock and controls, progressive blur, and 3D crystal onboarding."
-version: 2.0.0
+version: 2.0.1
 homepage: https://github.com/drgtdrgtgsd/ghn-ui
 repository: https://github.com/drgtdrgtgsd/ghn-ui
 issue_tracker: https://github.com/drgtdrgtgsd/ghn-ui/issues

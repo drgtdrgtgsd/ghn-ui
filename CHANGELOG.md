@@ -1,3 +1,7 @@
+## 2.0.1
+
+- Added 4 real-device 120Hz Impeller animated GIF showcases to `README.md` (fluid droplet controls & morphing menus, 2-blob metaball glass & 7-band dock, raymarched 3D crystal onboarding, and fingertip spring dialog + adaptive Mochi browser sheet).
+
 ## 2.0.0
 
 - Initial public release of **GHN UI** for Flutter Impeller (120Hz).
